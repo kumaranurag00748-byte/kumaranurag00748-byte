@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img" aria-labelledby="title">
+  <title id="title">Generic SQL database icon</title>
+  <path fill="#4479A1" d="M4 7c0-2.2 5.4-4 12-4s12 1.8 12 4v18c0 2.2-5.4 4-12 4S4 27.2 4 25V7z"/>
+  <path fill="none" stroke="#fff" stroke-width="1.5" d="M4 7c0 2.2 5.4 4 12 4s12-1.8 12-4M4 16c0 2.2 5.4 4 12 4s12-1.8 12-4"/>
+  <text x="16" y="16.5" fill="#fff" font-family="Arial,sans-serif" font-size="6.5" font-weight="700" text-anchor="middle">SQL</text>
+</svg>
