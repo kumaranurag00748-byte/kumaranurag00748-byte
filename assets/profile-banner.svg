@@ -1,46 +1,107 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
   <title id="title">Anurag Kumar — Software Developer</title>
-  <desc id="desc">A dark green and blue banner introducing Anurag Kumar, a computer science student and web developer.</desc>
+  <desc id="desc">A modern dark green and blue animated banner introducing Anurag Kumar, a computer science student and web developer.</desc>
   <defs>
+    <style>
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(14px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes floatSlow {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-6px); }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.82); }
+      }
+      .anim-1 { animation: fadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.05s both; }
+      .anim-2 { animation: fadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.16s both; }
+      .anim-3 { animation: fadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.28s both; }
+      .anim-4 { animation: fadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.40s both; }
+      .anim-emblem { animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.22s both, floatSlow 6s ease-in-out 1s infinite; }
+      .status-dot { transform-origin: 83px 68px; animation: pulseDot 2.2s ease-in-out infinite; }
+    </style>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#10151c"/>
-      <stop offset="0.56" stop-color="#13251f"/>
-      <stop offset="1" stop-color="#101a30"/>
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.52" stop-color="#111e1d"/>
+      <stop offset="1" stop-color="#0f1829"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#6de177"/>
+      <stop offset="0.5" stop-color="#4fd1c5"/>
       <stop offset="1" stop-color="#70a7ff"/>
     </linearGradient>
+    <linearGradient id="cardBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6de177" stop-opacity="0.35"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#70a7ff" stop-opacity="0.35"/>
+    </linearGradient>
     <radialGradient id="glow">
-      <stop offset="0" stop-color="#40bd69" stop-opacity=".3"/>
+      <stop offset="0" stop-color="#40bd69" stop-opacity="0.28"/>
+      <stop offset="0.6" stop-color="#70a7ff" stop-opacity="0.08"/>
       <stop offset="1" stop-color="#40bd69" stop-opacity="0"/>
-      <animate attributeName="cx" values="68%;74%;68%" dur="18s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="45%;55%;45%" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="66%;74%;66%" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="42%;56%;42%" dur="12s" repeatCount="indefinite"/>
     </radialGradient>
     <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#ffffff" stroke-opacity=".045" stroke-width="1"/>
+      <path d="M36 0H0V36" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
     </pattern>
   </defs>
-  <rect width="1200" height="380" rx="26" fill="url(#background)"/>
-  <rect width="1200" height="380" rx="26" fill="url(#grid)"/>
-  <circle cx="850" cy="170" r="330" fill="url(#glow)"/>
-  <path d="M0 330C250 275 360 401 650 324S1000 263 1200 311" fill="none" stroke="url(#accent)" stroke-opacity=".36" stroke-width="2" stroke-dasharray="12 10">
-    <animate attributeName="stroke-dashoffset" values="0;-44" dur="8s" repeatCount="indefinite"/>
+
+  <!-- Base Surface -->
+  <rect width="1200" height="380" rx="24" fill="url(#background)"/>
+  <rect width="1200" height="380" rx="24" fill="url(#grid)"/>
+  <circle cx="850" cy="170" r="340" fill="url(#glow)"/>
+
+  <!-- Flowing Animated Wave -->
+  <path d="M0 332C250 278 360 398 650 324S1000 264 1200 312" fill="none" stroke="url(#accent)" stroke-opacity="0.32" stroke-width="2" stroke-dasharray="12 10">
+    <animate attributeName="stroke-dashoffset" values="0;-44" dur="7s" repeatCount="indefinite"/>
   </path>
-  <rect x="64" y="58" width="46" height="4" rx="2" fill="url(#accent)"/>
-  <text x="64" y="101" fill="#a9b5c5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="4">COMPUTER SCIENCE · IIIT UNA</text>
-  <text x="60" y="190" fill="#f3f6fb" font-family="Arial, Helvetica, sans-serif" font-size="70" font-weight="700">Anurag Kumar</text>
-  <text x="64" y="235" fill="#c7d0de" font-family="Arial, Helvetica, sans-serif" font-size="23">Web developer building useful, responsive applications.</text>
-  <text x="64" y="299" fill="#76dc83" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1">REACT  ·  NODE.JS  ·  PYTHON  ·  POSTGRESQL</text>
-  <circle cx="945" cy="174" r="112" fill="#0e151d" fill-opacity=".72" stroke="#dce8f4" stroke-opacity=".16" stroke-width="2"/>
-  <circle cx="945" cy="174" r="87" fill="none" stroke="url(#accent)" stroke-opacity=".4" stroke-width="2" stroke-dasharray="3 11">
-    <animateTransform attributeName="transform" type="rotate" from="0 945 174" to="360 945 174" dur="36s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="945" cy="174" r="72" fill="none" stroke="#70a7ff" stroke-opacity=".18" stroke-width="1">
-    <animate attributeName="r" values="72;78;72" dur="5s" repeatCount="indefinite"/>
-    <animate attributeName="stroke-opacity" values=".08;.28;.08" dur="5s" repeatCount="indefinite"/>
-  </circle>
-  <text x="945" y="194" text-anchor="middle" fill="url(#accent)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="62" font-weight="700">&lt;/&gt;</text>
-  <text x="945" y="316" text-anchor="middle" fill="#a9b5c5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="3">BUILD · LEARN · SHIP</text>
-  <rect x="1" y="1" width="1198" height="378" rx="25" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+  <path d="M0 346C280 302 420 404 710 338S1030 286 1200 328" fill="none" stroke="#70a7ff" stroke-opacity="0.14" stroke-width="1.5" stroke-dasharray="6 12">
+    <animate attributeName="stroke-dashoffset" values="0;36" dur="10s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Status Pill -->
+  <g class="anim-1">
+    <rect x="64" y="52" width="268" height="32" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.1"/>
+    <circle class="status-dot" cx="83" cy="68" r="4.5" fill="#6de177"/>
+    <text x="98" y="72.5" fill="#c7d4e5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.8">COMPUTER SCIENCE · IIIT UNA</text>
+  </g>
+
+  <!-- Hero Title & Subtitle -->
+  <text class="anim-2" x="62" y="168" fill="#f3f6fb" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-1">Anurag Kumar</text>
+  <text class="anim-3" x="64" y="216" fill="#b4c0d0" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="22">Full-stack web developer building responsive, practical products.</text>
+
+  <!-- Modern Glass Pill Stack -->
+  <g class="anim-4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">
+    <rect x="64" y="258" width="88" height="34" rx="10" fill="#6de177" fill-opacity="0.1" stroke="#6de177" stroke-opacity="0.3"/>
+    <text x="108" y="279.5" text-anchor="middle" fill="#7ee787">REACT</text>
+
+    <rect x="164" y="258" width="102" height="34" rx="10" fill="#4fd1c5" fill-opacity="0.1" stroke="#4fd1c5" stroke-opacity="0.3"/>
+    <text x="215" y="279.5" text-anchor="middle" fill="#68e3d7">NODE.JS</text>
+
+    <rect x="278" y="258" width="96" height="34" rx="10" fill="#70a7ff" fill-opacity="0.1" stroke="#70a7ff" stroke-opacity="0.3"/>
+    <text x="326" y="279.5" text-anchor="middle" fill="#8bb9ff">PYTHON</text>
+
+    <rect x="386" y="258" width="128" height="34" rx="10" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="450" y="279.5" text-anchor="middle" fill="#d0dae8">POSTGRESQL</text>
+  </g>
+
+  <!-- Right Emblem with Floating + Orbital Transitions -->
+  <g class="anim-emblem">
+    <circle cx="955" cy="172" r="112" fill="#0d131a" fill-opacity="0.78" stroke="#dce8f4" stroke-opacity="0.14" stroke-width="1.5"/>
+    <circle cx="955" cy="172" r="90" fill="none" stroke="url(#accent)" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="4 12">
+      <animateTransform attributeName="transform" type="rotate" from="0 955 172" to="360 955 172" dur="32s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="955" cy="172" r="72" fill="none" stroke="#70a7ff" stroke-opacity="0.2" stroke-width="1.2">
+      <animate attributeName="r" values="70;78;70" dur="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.1;0.32;0.1" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="955" y="191" text-anchor="middle" fill="url(#accent)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="58" font-weight="700">&lt;/&gt;</text>
+    <text x="955" y="314" text-anchor="middle" fill="#8b9ab0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="3.5">BUILD · LEARN · SHIP</text>
+  </g>
+
+  <!-- Outer Crisp Gradient Border -->
+  <rect x="1" y="1" width="1198" height="378" rx="23" fill="none" stroke="url(#cardBorder)" stroke-width="1.5"/>
 </svg>
