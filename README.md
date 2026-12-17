@@ -20,10 +20,10 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <sub>01 &nbsp;·&nbsp; PRODUCT</sub>
-      <h3><a href="https://github.com/kumaranurag00748-byte/SpareLeads">SpareLeads ↗</a></h3>
-      <p>Turns a list of electronics components into practical project ideas, with single and multi-project generation.</p>
-      <p><code>REACT</code> &nbsp; <code>VITE</code> &nbsp; <code>JAVASCRIPT</code></p>
+      <sub>01 &nbsp;·&nbsp; FULL STACK</sub>
+      <h3><a href="https://marginalia-orpin-eight.vercel.app/">Marginalia ↗</a></h3>
+      <p>A full-stack reading journal for exploring books, documenting key insights, and tracking reading activity with a PostgreSQL-backed database.</p>
+      <p><code>REACT</code> &nbsp; <code>NODE.JS</code> &nbsp; <code>EXPRESS</code> &nbsp; <code>POSTGRESQL</code></p>
     </td>
     <td width="50%" valign="top">
       <sub>02 &nbsp;·&nbsp; FULL STACK</sub>
