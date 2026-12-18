@@ -21,7 +21,7 @@
   <tr>
     <td width="50%" valign="top">
       <sub>01 &nbsp;·&nbsp; FULL STACK</sub>
-      <h3><a href="https://marginalia-orpin-eight.vercel.app/">Marginalia ↗</a></h3>
+      <h3><a href="https://github.com/kumaranurag00748-byte/Marginalia">Marginalia ↗</a></h3>
       <p>A full-stack reading journal for exploring books, documenting key insights, and tracking reading activity with a PostgreSQL-backed database.</p>
       <p><code>REACT</code> &nbsp; <code>NODE.JS</code> &nbsp; <code>EXPRESS</code> &nbsp; <code>POSTGRESQL</code></p>
     </td>
